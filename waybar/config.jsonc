@@ -1,0 +1,23 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 38,
+    "spacing": 4,
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10,
+    "modules-left": ["custom/launcher", "hyprland/workspaces"],
+    "modules-center": ["hyprland/window"],
+    "modules-right": ["pulseaudio", "network", "cpu", "memory", "battery", "clock", "tray"],
+    "custom/launcher": { "format": "  ", "on-click": "walker", "tooltip": false },
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{icon}",
+        "format-icons": { "1": "I", "2": "II", "3": "III", "4": "IV", "5": "V", "urgent": "", "focused": "", "default": "" }
+    },
+    "clock": { "format": "{:%H:%M  %a %d}" },
+    "pulseaudio": { "format": "{icon} {volume}%", "format-muted": "", "format-icons": { "default": ["", "", ""] }, "on-click": "pavucontrol" },
+    "network": { "format-wifi": "", "format-ethernet": "", "format-disconnected": "" },
+    "battery": { "states": { "warning": 30, "critical": 15 }, "format": "{icon} {capacity}%", "format-icons": ["", "", "", "", ""] }
+}
